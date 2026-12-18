@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: 17
@@ -19,7 +19,7 @@ jobs:
       - name: Debug APK yığ
         run: |
           chmod +x gradlew
-          ./gradlew —no-daemon assembleDebug
+          ./gradlew assembleDebug
 
       - name: APK-nı yüklə
         uses: actions/upload-artifact@v4
